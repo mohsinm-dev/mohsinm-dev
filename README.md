@@ -1,6 +1,6 @@
 # Mohsin Mehmood
 
-AI Product Engineer at Kodamai · AI Agents · ML Systems · Distributed Software
+Senior AI Product Engineer at Kodamai · AI Agents · ML Systems · Distributed Software
 
 Website · LinkedIn · Email (mailto:to.mohsinmehmood@gmail.com) · Pakistan · Open to relocation
 
@@ -20,7 +20,7 @@ I’ve also built production ML and backend systems across healthcare, enterpris
 
 ## Open-Source Contributions
 
-### Google Flax · 14 merged PRs
+### Google Flax · 14 merged PRs [#5 in last 24 Months]
 
 Contributing to the internals of Flax NNX, the neural network library built on JAX.
 
