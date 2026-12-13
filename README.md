@@ -1,52 +1,81 @@
 # Mohsin Mehmood
 
-**Software Engineer · AI/ML Systems, Backend & Distributed Platforms**
+AI Product Engineer at Kodamai · AI Agents · ML Systems · Distributed Software
 
-I build production ML/LLM and agent systems in Python and Julia, and I fix the tools underneath them — with merged contributions to the internals of Flax NNX and the CPython interpreter. Most of my work sits at the boundary between production-grade ML and the messy reality of deploying it in regulated, high-stakes environments: healthcare, enterprise supply chain, and early-stage startups.
+Website · LinkedIn · Email (mailto:to.mohsinmehmood@gmail.com) · Pakistan · Open to relocation
 
----
+I build AI systems that write, execute and evaluate software. My work sits at the intersection of agentic AI, developer infrastructure, formal methods and distributed systems.
+
+At Kodamai, I work on AI-powered developer tools, integrating coding agents with mathematically structured workflow orchestration, application execution and automated verification through Kelvingrove.
+
+I’ve also built production ML and backend systems across healthcare, enterprise supply chains and early-stage startups, and contributed directly to the internals of Google Flax, CPython and Uber CausalML.
+
+## What I'm Working On
+
+- AI-powered software engineering — Coding agents that understand repositories, plan implementations, modify applications and evaluate their own work.
+- Trustworthy AI systems — Connecting AI-generated software with executable requirements, independent review and regression evidence.
+- Kelvingrove applications — Integrating typed, compositional workflows into AI-assisted software development.
+- Developer infrastructure — Application execution, isolated coding environments, automated build pipelines and reproducible verification.
+- Agent evaluation — Exploring how to identify unintended behavioral changes and preserve previously established application behavior.
 
 ## Open-Source Contributions
 
-| Project | Contribution |
+### Google Flax · 14 merged PRs
+
+Contributing to the internals of Flax NNX, the neural network library built on JAX.
+
+| Contribution | PR |
 |---|---|
-| [**google/flax**](https://github.com/google/flax) | **#5 contributor by commits over the trailing 24 months** ([contributor graph](https://github.com/google/flax/graphs/contributors?from=2024-12-06T19%3A00%3A00.000Z)) — 23 commits, +1,165 / −524, all merged into the **NNX core**. 10 merged PRs fixing module-system, transform (`jit`/`vmap`), and dtype-promotion bugs, including [#4891](https://github.com/google/flax/pull/4891) and [#5008](https://github.com/google/flax/pull/5008), both shipped in **v0.12.1**. |
-| [**python/cpython**](https://github.com/python/cpython) | 5 merged fixes. Fixed a hard crash in the C text-I/O core — `TextIOWrapper.tell()` assertion failure on standalone carriage return ([#141331](https://github.com/python/cpython/pull/141331)), backported to **Python 3.13 and 3.14**. Plus four merged documentation fixes: `re.Match.group()` range claim ([#144696](https://github.com/python/cpython/pull/144696)), asyncio Task cancellation propagation ([#141249](https://github.com/python/cpython/pull/141249)), `BufferedRandom` inheritance ([#141629](https://github.com/python/cpython/pull/141629)), and object comparison semantics ([#141221](https://github.com/python/cpython/pull/141221)). |
-| [**uber/causalml**](https://github.com/uber/causalml) | Fixed `estimation_sample_size` not propagating from `UpliftRandomForestClassifier` to individual trees ([#850](https://github.com/uber/causalml/pull/850)) — silently broken behaviour in the core uplift Cython layer. |
+| Restore module methods when nnx.tabulate fails | #5674 |
+| Fix MultiMetric GraphDef hashing under JIT | #5492 |
+| Fix bound method handling in NNX transforms | #5055 |
+| Fix JIT static arguments with input sharding | #4996 |
+| Fix variable hooks in nnx.tabulate | #5008 |
+| Fix crashes involving empty dictionaries and None values | #4891 |
 
----
+View all merged Flax contributions →
 
-## Stack
+### Python CPython · 5 fixes and 2 backports
 
-```python
-languages = ["Python", "Julia", "C/C++ (CPython core, Cython)", "SQL", "Bash"]
+Fixed an assertion failure in the C implementation of TextIOWrapper.tell() triggered by files ending with a standalone carriage return.
 
-genai_and_agents = [
-    "LLM agent & tool-use architectures", "LangChain", "LangGraph", "PydanticAI",
-    "MCP servers", "RAG (hybrid dense+sparse retrieval, reranking)",
-    "multi-provider model routing & failover", "structured outputs",
-    "LoRA / SFT fine-tuning",
-]
+The fix was merged into CPython and backported to Python 3.13 and 3.14.
 
-ml_and_eval = [
-    "PyTorch", "JAX/Flax (NNX internals)", "XGBoost", "scikit-learn",
-    "HuggingFace", "DeepEval", "LLM-as-judge", "regression suites",
-]
+Original fix · Python 3.13 · Python 3.14
 
-backend_and_infra = [
-    "async/concurrent pipelines", "microservices (REST + message queues)",
-    "blue/green deploys", "distributed tracing (OpenTelemetry)",
-    "GCP (Vertex AI, BigQuery)", "AWS (EC2, Lambda, S3)",
-    "Docker", "GitHub Actions CI/CD",
-    "PostgreSQL", "Redis", "Qdrant", "RabbitMQ", "Airflow",
-]
-```
+Additional contributions include documentation corrections covering asyncio cancellation, regular expressions, buffered I/O and object comparison semantics.
 
----
+### Uber CausalML · 4 merged PRs
 
-## Contact
+Contributions to causal inference algorithms, uplift modeling and testing infrastructure.
 
-- **Website**: [mohsinmehmood.com](https://mohsinmehmood.com)
-- **LinkedIn**: [mohsinmehmood-m](https://www.linkedin.com/in/mohsinmehmood-m/)
-- **Email**: to.mohsinmehmood@gmail.com
-- **Location**: Pakistan · Open to relocation
+- #850 — Fixed a silently ignored estimation sample size parameter in uplift random forests.
+- #878 — Fixed prediction failures on read-only arrays.
+- #879 — Fixed bootstrap seed handling in doubly robust learners.
+- #977 — Enabled optional backend tests on pull requests.
+
+## Technical Stack
+
+| Domain | Technologies |
+|---|---|
+| Languages | Python, Julia, TypeScript, C/C++, Cython, SQL, Bash |
+| AI Agents | Tool-use architectures, MCP, LangGraph, LangChain, PydanticAI, multi-agent orchestration |
+| AI Infrastructure | Model routing, provider failover, structured outputs, RAG, hybrid retrieval, reranking |
+| Machine Learning | JAX, Flax NNX, PyTorch, Hugging Face, XGBoost, scikit-learn, LoRA, SFT |
+| Evaluation & Verification | Agent evaluation, DeepEval, regression testing, executable specifications, workflow validation |
+| Backend | Distributed services, asynchronous pipelines, REST APIs, message queues |
+| Infrastructure | GCP, Vertex AI, AWS, Docker, GitHub Actions, OpenTelemetry |
+| Data | PostgreSQL, Redis, Qdrant, RabbitMQ, BigQuery, Airflow |
+
+## Engineering Interests
+
+- AI agents for software engineering
+- Formal methods for AI-generated software
+- Compositional and distributed systems
+- Automated reasoning and program verification
+- ML framework internals
+- Reliable evaluation of autonomous agents
+
+———
+
+mohsinmehmood.com · LinkedIn · Email (mailto:to.mohsinmehmood@gmail.com)
